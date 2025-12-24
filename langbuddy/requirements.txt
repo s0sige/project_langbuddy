@@ -1,0 +1,18 @@
+python-dotenv>=1.0.0
+pydantic>=2.6.0
+
+# LangChain core
+langchain>=0.2.12
+langchain-core>=0.2.30
+
+# OpenAI provider via LangChain
+langchain-openai>=0.1.22
+
+# Optional Retrieval (Chroma)
+langchain-chroma>=0.1.2
+chromadb>=0.5.5
+
+# If you want Gemini:
+# langchain-google-genai>=1.0.8
+
+python-telegram-bot>=21.0
